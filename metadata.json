@@ -1,0 +1,8 @@
+{
+  "name": "CareerHub",
+  "description": "CareerHub — Your Career. Your Future. Your Opportunity. Full-stack job recruitment and management platform connecting job seekers, recruiters, and administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

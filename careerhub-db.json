@@ -1,0 +1,859 @@
+{
+  "users": [
+    {
+      "id": "usr-cand-demo-1",
+      "email": "arjun.mehta@careerhub.demo",
+      "passwordHash": "a62bdc5fd6d2da72f87f0c5b1adcd040:813cb81592d59bd8d0dbceb68386d9070ae508c9d88ffd33d5ed26c3a99734e8bdb1d0b5b9b9d20e2525e8c0c19a362d67ef306d83eac1b8800b63abf071c1c8",
+      "fullName": "Arjun Mehta",
+      "role": "CANDIDATE",
+      "avatarUrl": null,
+      "isActive": true,
+      "createdAt": "2026-10-27T13:53:01.024Z",
+      "updatedAt": "2026-12-11T13:53:00.939Z"
+    },
+    {
+      "id": "usr-rec-demo-1",
+      "email": "elena.vance@vanguard.demo",
+      "passwordHash": "a62bdc5fd6d2da72f87f0c5b1adcd040:813cb81592d59bd8d0dbceb68386d9070ae508c9d88ffd33d5ed26c3a99734e8bdb1d0b5b9b9d20e2525e8c0c19a362d67ef306d83eac1b8800b63abf071c1c8",
+      "fullName": "Elena Vance",
+      "role": "RECRUITER",
+      "avatarUrl": null,
+      "isActive": true,
+      "createdAt": "2026-10-12T13:53:01.024Z",
+      "updatedAt": "2026-12-11T13:53:00.939Z"
+    },
+    {
+      "id": "usr-rec-demo-2",
+      "email": "rohan.kapoor@northstar.demo",
+      "passwordHash": "a62bdc5fd6d2da72f87f0c5b1adcd040:813cb81592d59bd8d0dbceb68386d9070ae508c9d88ffd33d5ed26c3a99734e8bdb1d0b5b9b9d20e2525e8c0c19a362d67ef306d83eac1b8800b63abf071c1c8",
+      "fullName": "Rohan Kapoor",
+      "role": "RECRUITER",
+      "avatarUrl": null,
+      "isActive": true,
+      "createdAt": "2026-11-01T13:53:01.024Z",
+      "updatedAt": "2026-12-11T13:53:00.939Z"
+    }
+  ],
+  "candidateProfiles": [
+    {
+      "id": "cand-prof-1",
+      "userId": "usr-cand-demo-1",
+      "headline": "Full-Stack Software Engineer · TypeScript, React, Node.js & PostgreSQL",
+      "bio": "Product-focused software engineer with 4 years of experience architecting scalable SaaS web platforms, RESTful APIs, and accessible design systems.",
+      "phone": "+1 (415) 555-0184",
+      "location": "San Francisco, CA",
+      "experienceYears": 4,
+      "desiredRole": "Senior Full-Stack Engineer",
+      "expectedSalary": 145000,
+      "linkedinUrl": "https://linkedin.com/in/arjun-mehta-dev",
+      "githubUrl": "https://github.com/arjun-mehta-dev",
+      "portfolioUrl": "https://arjunmehta.dev",
+      "availability": "2 Weeks Notice",
+      "updatedAt": "2026-12-11T13:53:00.939Z"
+    }
+  ],
+  "companies": [
+    {
+      "id": "comp-1",
+      "name": "Vanguard Cloud Systems",
+      "slug": "vanguard-cloud-systems",
+      "logoUrl": null,
+      "industry": "Enterprise Cloud Infrastructure",
+      "size": "500–1,000 employees",
+      "headquarters": "San Francisco, CA",
+      "websiteUrl": "https://example.com/vanguard",
+      "foundedYear": 2018,
+      "description": "Vanguard Cloud Systems builds resilient multi-region orchestration engines and developer observability platforms trusted by engineering teams worldwide.",
+      "isVerified": true,
+      "createdAt": "2026-09-12T13:53:00.939Z",
+      "updatedAt": "2026-12-11T13:53:00.939Z"
+    },
+    {
+      "id": "comp-2",
+      "name": "Aegis Security Labs",
+      "slug": "aegis-security-labs",
+      "logoUrl": null,
+      "industry": "Cybersecurity & Zero Trust",
+      "size": "200–500 employees",
+      "headquarters": "Austin, TX",
+      "websiteUrl": "https://example.com/aegis",
+      "foundedYear": 2020,
+      "description": "Aegis Security Labs delivers automated vulnerability detection, continuous compliance posture management, and identity-first network security.",
+      "isVerified": true,
+      "createdAt": "2026-09-22T13:53:00.939Z",
+      "updatedAt": "2026-12-11T13:53:00.939Z"
+    },
+    {
+      "id": "comp-3",
+      "name": "Meridian FinTech",
+      "slug": "meridian-fintech",
+      "logoUrl": null,
+      "industry": "Financial Technology",
+      "size": "1,000–5,000 employees",
+      "headquarters": "New York, NY",
+      "websiteUrl": "https://example.com/meridian",
+      "foundedYear": 2016,
+      "description": "Meridian FinTech powers real-time treasury management, cross-border settlements, and automated risk analytics for modern enterprises.",
+      "isVerified": true,
+      "createdAt": "2026-09-27T13:53:00.939Z",
+      "updatedAt": "2026-12-11T13:53:00.939Z"
+    },
+    {
+      "id": "comp-4",
+      "name": "Helios Neural Studio",
+      "slug": "helios-neural-studio",
+      "logoUrl": null,
+      "industry": "Applied Artificial Intelligence",
+      "size": "50–200 employees",
+      "headquarters": "Seattle, WA",
+      "websiteUrl": "https://example.com/helios",
+      "foundedYear": 2022,
+      "description": "Helios Neural Studio develops domain-tuned multimodal inference pipelines and enterprise workflow intelligence systems.",
+      "isVerified": true,
+      "createdAt": "2026-10-12T13:53:00.939Z",
+      "updatedAt": "2026-12-11T13:53:00.939Z"
+    },
+    {
+      "id": "comp-5",
+      "name": "Northstar Digital Commerce",
+      "slug": "northstar-digital-commerce",
+      "logoUrl": null,
+      "industry": "Retail Technology & SaaS",
+      "size": "200–500 employees",
+      "headquarters": "Bengaluru, India",
+      "websiteUrl": "https://example.com/northstar",
+      "foundedYear": 2019,
+      "description": "Northstar Digital Commerce builds composable storefront infrastructure, inventory telemetry, and global checkout experiences.",
+      "isVerified": true,
+      "createdAt": "2026-10-22T13:53:00.939Z",
+      "updatedAt": "2026-12-11T13:53:00.939Z"
+    },
+    {
+      "id": "comp-6",
+      "name": "Atelier Forma",
+      "slug": "atelier-forma",
+      "logoUrl": null,
+      "industry": "Brand & Product Design",
+      "size": "50–200 employees",
+      "headquarters": "London, UK",
+      "websiteUrl": "https://example.com/atelier",
+      "foundedYear": 2021,
+      "description": "Atelier Forma partners with high-growth technology ventures to craft design systems, editorial identities, and flagship digital products.",
+      "isVerified": false,
+      "createdAt": "2026-11-11T13:53:00.939Z",
+      "updatedAt": "2026-12-11T13:53:00.939Z"
+    }
+  ],
+  "recruiterProfiles": [
+    {
+      "id": "rec-prof-1",
+      "userId": "usr-rec-demo-1",
+      "companyId": "comp-1",
+      "jobTitle": "Head of Technical Recruiting",
+      "phone": "+1 (415) 555-0120"
+    },
+    {
+      "id": "rec-prof-2",
+      "userId": "usr-rec-demo-2",
+      "companyId": "comp-5",
+      "jobTitle": "Engineering Talent Partner",
+      "phone": "+91 80 5550 1420"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "Software Development",
+      "slug": "software-development",
+      "description": "Backend, distributed systems, mobile, and platform engineering roles."
+    },
+    {
+      "id": "cat-2",
+      "name": "Web Development",
+      "slug": "web-development",
+      "description": "Frontend, full-stack web architecture, and UI engineering."
+    },
+    {
+      "id": "cat-3",
+      "name": "Data Science",
+      "slug": "data-science",
+      "description": "Analytics, statistical modeling, data pipelines, and business intelligence."
+    },
+    {
+      "id": "cat-4",
+      "name": "Artificial Intelligence",
+      "slug": "artificial-intelligence",
+      "description": "Machine learning engineering, LLM systems, and applied research."
+    },
+    {
+      "id": "cat-5",
+      "name": "Cybersecurity",
+      "slug": "cybersecurity",
+      "description": "Application security, cloud defense, SOC operations, and compliance."
+    },
+    {
+      "id": "cat-6",
+      "name": "Marketing",
+      "slug": "marketing",
+      "description": "Product marketing, growth strategy, demand generation, and brand communications."
+    },
+    {
+      "id": "cat-7",
+      "name": "Finance",
+      "slug": "finance",
+      "description": "Corporate finance, FP&A, accounting, and risk analysis."
+    },
+    {
+      "id": "cat-8",
+      "name": "Human Resources",
+      "slug": "human-resources",
+      "description": "Talent acquisition, people operations, and organizational development."
+    },
+    {
+      "id": "cat-9",
+      "name": "Business Management",
+      "slug": "business-management",
+      "description": "Product strategy, operations leadership, and program management."
+    },
+    {
+      "id": "cat-10",
+      "name": "Graphic Design",
+      "slug": "graphic-design",
+      "description": "Brand identity, visual design systems, motion, and digital product design."
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-1",
+      "title": "Senior Full-Stack Engineer (Platform)",
+      "companyId": "comp-1",
+      "recruiterId": "rec-prof-1",
+      "categoryId": "cat-1",
+      "location": "San Francisco, CA",
+      "workMode": "Hybrid",
+      "employmentType": "Full-Time",
+      "experienceLevel": "Senior",
+      "minExperienceYears": 4,
+      "salaryMin": 155000,
+      "salaryMax": 195000,
+      "currency": "USD",
+      "description": "Join Vanguard Cloud Systems to design and scale our core developer observability control plane. You will own end-to-end architecture across TypeScript React interfaces and high-throughput Node.js & PostgreSQL services.",
+      "responsibilities": [
+        "Architect and ship customer-facing telemetry workflows in React, TypeScript, and Tailwind CSS.",
+        "Design normalized relational database schemas and low-latency REST APIs.",
+        "Partner with infrastructure and product design leads to elevate system reliability.",
+        "Mentor mid-level engineers through structured code reviews and architecture RFCs."
+      ],
+      "qualifications": [
+        "4+ years of production full-stack engineering experience with TypeScript and React.",
+        "Strong command of PostgreSQL query optimization and transactional integrity.",
+        "Experience designing secure role-based access control and authentication flows."
+      ],
+      "skillsRequired": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "applicationDeadline": "2027-01-15",
+      "isActive": true,
+      "isFeatured": true,
+      "isReported": false,
+      "viewsCount": 412,
+      "createdAt": "2026-12-09T13:53:01.024Z",
+      "updatedAt": "2026-12-09T13:53:01.024Z"
+    },
+    {
+      "id": "job-2",
+      "title": "Frontend Web Architect",
+      "companyId": "comp-5",
+      "recruiterId": "rec-prof-2",
+      "categoryId": "cat-2",
+      "location": "Bengaluru, India",
+      "workMode": "Hybrid",
+      "employmentType": "Full-Time",
+      "experienceLevel": "Senior",
+      "minExperienceYears": 4,
+      "salaryMin": 95000,
+      "salaryMax": 130000,
+      "currency": "USD",
+      "description": "Northstar Digital Commerce is seeking a Frontend Web Architect to lead our next-generation composable storefront engine used by hundreds of global merchants.",
+      "responsibilities": [
+        "Establish frontend performance budgets, Core Web Vitals monitoring, and accessibility standards.",
+        "Build reusable, themeable UI component primitives in React and TypeScript.",
+        "Collaborate with checkout API teams to streamline sub-second storefront transitions."
+      ],
+      "qualifications": [
+        "4+ years building complex single-page or SSR web applications.",
+        "Deep familiarity with modern CSS architecture, state management, and bundle optimization."
+      ],
+      "skillsRequired": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS",
+        "Web Performance"
+      ],
+      "applicationDeadline": "2027-01-08",
+      "isActive": true,
+      "isFeatured": true,
+      "isReported": false,
+      "viewsCount": 289,
+      "createdAt": "2026-12-08T13:53:01.024Z",
+      "updatedAt": "2026-12-08T13:53:01.024Z"
+    },
+    {
+      "id": "job-3",
+      "title": "Applied AI & LLM Systems Engineer",
+      "companyId": "comp-4",
+      "recruiterId": "rec-prof-1",
+      "categoryId": "cat-4",
+      "location": "Seattle, WA",
+      "workMode": "Remote",
+      "employmentType": "Full-Time",
+      "experienceLevel": "Mid Level",
+      "minExperienceYears": 3,
+      "salaryMin": 160000,
+      "salaryMax": 210000,
+      "currency": "USD",
+      "description": "Build production-grade retrieval-augmented generation workflows, structured extraction pipelines, and automated evaluation suites for enterprise customers.",
+      "responsibilities": [
+        "Develop low-latency inference orchestration services with strict schema validation.",
+        "Design benchmark datasets and automated regression scoring for model updates.",
+        "Integrate vector indexing and hybrid search across PostgreSQL and cloud pipelines."
+      ],
+      "qualifications": [
+        "3+ years building backend systems in Python or TypeScript.",
+        "Hands-on experience with LLM evaluation, embeddings, and prompt reliability."
+      ],
+      "skillsRequired": [
+        "Python",
+        "TypeScript",
+        "Machine Learning",
+        "PostgreSQL",
+        "RAG"
+      ],
+      "applicationDeadline": "2027-01-20",
+      "isActive": true,
+      "isFeatured": true,
+      "isReported": false,
+      "viewsCount": 530,
+      "createdAt": "2026-12-10T13:53:01.024Z",
+      "updatedAt": "2026-12-10T13:53:01.024Z"
+    },
+    {
+      "id": "job-4",
+      "title": "Cloud Application Security Engineer",
+      "companyId": "comp-2",
+      "recruiterId": "rec-prof-1",
+      "categoryId": "cat-5",
+      "location": "Austin, TX",
+      "workMode": "Hybrid",
+      "employmentType": "Full-Time",
+      "experienceLevel": "Mid Level",
+      "minExperienceYears": 3,
+      "salaryMin": 140000,
+      "salaryMax": 175000,
+      "currency": "USD",
+      "description": "Protect enterprise cloud workloads by conducting threat modeling, automating SAST/DAST pipelines, and hardening multi-tenant API architectures.",
+      "responsibilities": [
+        "Lead architectural security reviews and penetration testing remediation sprints.",
+        "Implement automated dependency auditing and IAM least-privilege guardrails.",
+        "Partner with product engineers to eliminate OWASP Top 10 risks early in SDLC."
+      ],
+      "qualifications": [
+        "3+ years in application or cloud security engineering.",
+        "Fluency in OAuth 2.0, JWT security, TLS, and container isolation."
+      ],
+      "skillsRequired": [
+        "AppSec",
+        "Cloud Security",
+        "OAuth 2.0",
+        "Kubernetes",
+        "Threat Modeling"
+      ],
+      "applicationDeadline": "2027-01-05",
+      "isActive": true,
+      "isFeatured": true,
+      "isReported": false,
+      "viewsCount": 245,
+      "createdAt": "2026-12-07T13:53:01.024Z",
+      "updatedAt": "2026-12-07T13:53:01.024Z"
+    },
+    {
+      "id": "job-5",
+      "title": "Senior Data Scientist — Risk Modeling",
+      "companyId": "comp-3",
+      "recruiterId": "rec-prof-1",
+      "categoryId": "cat-3",
+      "location": "New York, NY",
+      "workMode": "On-site",
+      "employmentType": "Full-Time",
+      "experienceLevel": "Senior",
+      "minExperienceYears": 5,
+      "salaryMin": 165000,
+      "salaryMax": 205000,
+      "currency": "USD",
+      "description": "Design statistical fraud detection and liquidity forecasting models powering real-time institutional settlements at Meridian FinTech.",
+      "responsibilities": [
+        "Develop and monitor real-time anomaly scoring models across high-volume payment streams.",
+        "Collaborate with data engineering to deploy reproducible feature stores.",
+        "Present model governance findings to executive risk committees."
+      ],
+      "qualifications": [
+        "M.S. or equivalent quantitative experience in Statistics, CS, or Mathematics.",
+        "5+ years deploying predictive models in production financial environments."
+      ],
+      "skillsRequired": [
+        "Python",
+        "SQL",
+        "Statistical Modeling",
+        "PyTorch",
+        "Airflow"
+      ],
+      "applicationDeadline": "2027-01-10",
+      "isActive": true,
+      "isFeatured": false,
+      "isReported": false,
+      "viewsCount": 198,
+      "createdAt": "2026-12-06T13:53:01.024Z",
+      "updatedAt": "2026-12-06T13:53:01.024Z"
+    },
+    {
+      "id": "job-6",
+      "title": "Product Design Lead — Design Systems",
+      "companyId": "comp-6",
+      "recruiterId": "rec-prof-2",
+      "categoryId": "cat-10",
+      "location": "London, UK",
+      "workMode": "Remote",
+      "employmentType": "Full-Time",
+      "experienceLevel": "Lead / Principal",
+      "minExperienceYears": 6,
+      "salaryMin": 125000,
+      "salaryMax": 155000,
+      "currency": "USD",
+      "description": "Shape multi-brand design systems, typographic standards, and high-craft interactive product surfaces for Atelier Forma partner startups.",
+      "responsibilities": [
+        "Own component token libraries across Figma and production React implementations.",
+        "Establish WCAG AA accessibility audits and responsive layout guidelines.",
+        "Mentor senior product designers across client engagements."
+      ],
+      "qualifications": [
+        "6+ years of product and design systems leadership.",
+        "Portfolio demonstrating complex SaaS dashboards and editorial web design."
+      ],
+      "skillsRequired": [
+        "Design Systems",
+        "Figma",
+        "Typography",
+        "Accessibility",
+        "Prototyping"
+      ],
+      "applicationDeadline": "2027-01-02",
+      "isActive": true,
+      "isFeatured": false,
+      "isReported": false,
+      "viewsCount": 176,
+      "createdAt": "2026-12-05T13:53:01.024Z",
+      "updatedAt": "2026-12-05T13:53:01.024Z"
+    },
+    {
+      "id": "job-7",
+      "title": "Growth & Product Marketing Manager",
+      "companyId": "comp-5",
+      "recruiterId": "rec-prof-2",
+      "categoryId": "cat-6",
+      "location": "Remote",
+      "workMode": "Remote",
+      "employmentType": "Full-Time",
+      "experienceLevel": "Mid Level",
+      "minExperienceYears": 3,
+      "salaryMin": 105000,
+      "salaryMax": 135000,
+      "currency": "USD",
+      "description": "Drive global merchant adoption through sharp positioning, product launch campaigns, and conversion analytics at Northstar Digital Commerce.",
+      "responsibilities": [
+        "Craft messaging frameworks, competitive battlecards, and customer case studies.",
+        "Run multi-channel acquisition experiments and measure pipeline attribution."
+      ],
+      "qualifications": [
+        "3+ years in B2B SaaS product or growth marketing.",
+        "Strong analytical fluency with funnel metrics and lifecycle automation."
+      ],
+      "skillsRequired": [
+        "Product Marketing",
+        "B2B SaaS",
+        "Demand Gen",
+        "Analytics",
+        "Copywriting"
+      ],
+      "applicationDeadline": "2026-12-31",
+      "isActive": true,
+      "isFeatured": false,
+      "isReported": false,
+      "viewsCount": 142,
+      "createdAt": "2026-12-04T13:53:01.024Z",
+      "updatedAt": "2026-12-04T13:53:01.024Z"
+    },
+    {
+      "id": "job-8",
+      "title": "Corporate FP&A Associate",
+      "companyId": "comp-3",
+      "recruiterId": "rec-prof-1",
+      "categoryId": "cat-7",
+      "location": "New York, NY",
+      "workMode": "Hybrid",
+      "employmentType": "Full-Time",
+      "experienceLevel": "Mid Level",
+      "minExperienceYears": 2,
+      "salaryMin": 115000,
+      "salaryMax": 145000,
+      "currency": "USD",
+      "description": "Support quarterly forecasting, unit-economics modeling, and strategic board reporting across Meridian FinTech business units.",
+      "responsibilities": [
+        "Build dynamic three-statement financial models and SaaS cohort analyses.",
+        "Partner with department leads on annual headcount and operating budgets."
+      ],
+      "qualifications": [
+        "2+ years in FP&A, investment banking, or corporate finance.",
+        "Advanced Excel, SQL, and financial reporting mastery."
+      ],
+      "skillsRequired": [
+        "Financial Modeling",
+        "FP&A",
+        "SQL",
+        "Variance Analysis",
+        "Excel"
+      ],
+      "applicationDeadline": "2027-01-12",
+      "isActive": true,
+      "isFeatured": false,
+      "isReported": false,
+      "viewsCount": 118,
+      "createdAt": "2026-12-03T13:53:01.024Z",
+      "updatedAt": "2026-12-03T13:53:01.024Z"
+    },
+    {
+      "id": "job-9",
+      "title": "People Operations & Talent Specialist",
+      "companyId": "comp-1",
+      "recruiterId": "rec-prof-1",
+      "categoryId": "cat-8",
+      "location": "San Francisco, CA",
+      "workMode": "Hybrid",
+      "employmentType": "Full-Time",
+      "experienceLevel": "Entry Level",
+      "minExperienceYears": 1,
+      "salaryMin": 82000,
+      "salaryMax": 102000,
+      "currency": "USD",
+      "description": "Coordinate seamless candidate experiences, onboarding programs, and employee engagement initiatives across our growing engineering hubs.",
+      "responsibilities": [
+        "Manage structured interview scheduling and candidate communications.",
+        "Maintain HRIS accuracy and compliance documentation across US & global teams."
+      ],
+      "qualifications": [
+        "1–3 years in recruiting coordination or people operations.",
+        "Exceptional written communication and organizational rigor."
+      ],
+      "skillsRequired": [
+        "Talent Operations",
+        "Onboarding",
+        "HRIS",
+        "Interview Coordination"
+      ],
+      "applicationDeadline": "2026-12-29",
+      "isActive": true,
+      "isFeatured": false,
+      "isReported": false,
+      "viewsCount": 95,
+      "createdAt": "2026-12-02T13:53:01.024Z",
+      "updatedAt": "2026-12-02T13:53:01.024Z"
+    },
+    {
+      "id": "job-10",
+      "title": "Technical Program Manager — Cloud Ops",
+      "companyId": "comp-1",
+      "recruiterId": "rec-prof-1",
+      "categoryId": "cat-9",
+      "location": "Remote",
+      "workMode": "Remote",
+      "employmentType": "Full-Time",
+      "experienceLevel": "Senior",
+      "minExperienceYears": 5,
+      "salaryMin": 150000,
+      "salaryMax": 185000,
+      "currency": "USD",
+      "description": "Orchestrate cross-functional cloud region rollouts, reliability initiatives, and enterprise customer migrations across engineering squads.",
+      "responsibilities": [
+        "Drive quarterly roadmap alignment across platform, security, and support teams.",
+        "Identify delivery bottlenecks and establish clear milestone reporting."
+      ],
+      "qualifications": [
+        "5+ years as a Technical Program Manager in cloud SaaS.",
+        "Proven track record shipping multi-quarter infrastructure programs."
+      ],
+      "skillsRequired": [
+        "Program Management",
+        "Cloud Infrastructure",
+        "Agile",
+        "Risk Mitigation"
+      ],
+      "applicationDeadline": "2027-01-09",
+      "isActive": true,
+      "isFeatured": false,
+      "isReported": false,
+      "viewsCount": 164,
+      "createdAt": "2026-12-01T13:53:01.024Z",
+      "updatedAt": "2026-12-01T13:53:01.024Z"
+    },
+    {
+      "id": "job-11",
+      "title": "Full-Stack Web Developer Intern (Summer 2026)",
+      "companyId": "comp-5",
+      "recruiterId": "rec-prof-2",
+      "categoryId": "cat-2",
+      "location": "Bengaluru, India",
+      "workMode": "On-site",
+      "employmentType": "Internship",
+      "experienceLevel": "Entry Level",
+      "minExperienceYears": 0,
+      "salaryMin": 28000,
+      "salaryMax": 36000,
+      "currency": "USD",
+      "description": "A structured 16-week engineering internship working alongside senior architects on production merchant analytics and storefront widgets.",
+      "responsibilities": [
+        "Implement responsive React components with automated unit and integration tests.",
+        "Contribute to Node.js backend endpoints and database migrations."
+      ],
+      "qualifications": [
+        "Pursuing or recently completed B.S./B.Tech in Computer Science or related field.",
+        "Familiarity with JavaScript/TypeScript, React, and Git workflows."
+      ],
+      "skillsRequired": [
+        "TypeScript",
+        "React",
+        "Node.js",
+        "Git"
+      ],
+      "applicationDeadline": "2027-01-25",
+      "isActive": true,
+      "isFeatured": false,
+      "isReported": false,
+      "viewsCount": 310,
+      "createdAt": "2026-12-10T13:53:01.024Z",
+      "updatedAt": "2026-12-10T13:53:01.024Z"
+    },
+    {
+      "id": "job-12",
+      "title": "Contract Security Compliance Auditor",
+      "companyId": "comp-2",
+      "recruiterId": "rec-prof-1",
+      "categoryId": "cat-5",
+      "location": "Remote",
+      "workMode": "Remote",
+      "employmentType": "Contract",
+      "experienceLevel": "Senior",
+      "minExperienceYears": 4,
+      "salaryMin": 130000,
+      "salaryMax": 160000,
+      "currency": "USD",
+      "description": "Lead SOC 2 Type II and ISO 27001 readiness engagements for enterprise customers adopting Aegis Security Labs.",
+      "responsibilities": [
+        "Evaluate cloud access controls, logging policies, and incident response playbooks.",
+        "Deliver executive audit readiness reports and remediation checklists."
+      ],
+      "qualifications": [
+        "4+ years in cybersecurity compliance (SOC 2, ISO 27001, HIPAA).",
+        "CISA or CISSP certification preferred."
+      ],
+      "skillsRequired": [
+        "SOC 2",
+        "ISO 27001",
+        "Cloud Governance",
+        "Risk Assessment"
+      ],
+      "applicationDeadline": "2027-01-04",
+      "isActive": true,
+      "isFeatured": false,
+      "isReported": false,
+      "viewsCount": 109,
+      "createdAt": "2026-11-30T13:53:01.024Z",
+      "updatedAt": "2026-11-30T13:53:01.024Z"
+    }
+  ],
+  "resumes": [
+    {
+      "id": "res-demo-1",
+      "candidateId": "cand-prof-1",
+      "title": "Arjun Mehta — Full-Stack Engineer Resume (2026)",
+      "fileName": "Arjun_Mehta_Resume_2026.pdf",
+      "filePath": "sample-arjun-mehta-resume.pdf",
+      "mimeType": "application/pdf",
+      "fileSizeBytes": 701,
+      "isPrimary": true,
+      "createdAt": "2026-11-29T13:53:01.024Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": "app-demo-1",
+      "jobId": "job-1",
+      "candidateId": "cand-prof-1",
+      "resumeId": "res-demo-1",
+      "coverLetter": "Excited to bring 4 years of React, TypeScript, and PostgreSQL observability engineering to Vanguard Cloud Systems.",
+      "status": "Interview Scheduled",
+      "recruiterNotes": "Strong full-stack portfolio and Berkeley EECS background. Advancing to technical panel.",
+      "createdAt": "2026-12-06T13:53:01.024Z",
+      "updatedAt": "2026-12-10T13:53:01.024Z"
+    },
+    {
+      "id": "app-demo-2",
+      "jobId": "job-2",
+      "candidateId": "cand-prof-1",
+      "resumeId": "res-demo-1",
+      "coverLetter": "Passionate about high-performance storefront architecture and design systems.",
+      "status": "Under Review",
+      "recruiterNotes": "Initial screen looks promising.",
+      "createdAt": "2026-12-09T13:53:01.024Z",
+      "updatedAt": "2026-12-09T13:53:01.024Z"
+    }
+  ],
+  "savedJobs": [
+    {
+      "id": "sav-demo-1",
+      "jobId": "job-3",
+      "candidateId": "cand-prof-1",
+      "createdAt": "2026-12-09T13:53:01.024Z"
+    }
+  ],
+  "savedSearches": [
+    {
+      "id": "ss-demo-1",
+      "candidateId": "cand-prof-1",
+      "label": "Remote Senior TypeScript Roles",
+      "query": "Engineer",
+      "location": "Remote",
+      "category": "software-development",
+      "createdAt": "2026-12-08T13:53:01.025Z"
+    }
+  ],
+  "education": [
+    {
+      "id": "edu-1",
+      "candidateId": "cand-prof-1",
+      "institution": "University of California, Berkeley",
+      "degree": "B.S.",
+      "fieldOfStudy": "Electrical Engineering & Computer Sciences",
+      "startYear": 2018,
+      "endYear": 2022,
+      "grade": "3.84 GPA"
+    }
+  ],
+  "workExperience": [
+    {
+      "id": "exp-1",
+      "candidateId": "cand-prof-1",
+      "companyName": "CloudScale Analytics",
+      "jobTitle": "Software Engineer II",
+      "location": "San Francisco, CA",
+      "startDate": "2023-06",
+      "endDate": null,
+      "isCurrent": true,
+      "description": "Led development of multi-tenant analytics dashboards in React and TypeScript, reducing query latency by 42% across PostgreSQL reporting endpoints."
+    },
+    {
+      "id": "exp-2",
+      "candidateId": "cand-prof-1",
+      "companyName": "BrightPath Systems",
+      "jobTitle": "Junior Full-Stack Developer",
+      "location": "San Jose, CA",
+      "startDate": "2022-07",
+      "endDate": "2023-05",
+      "isCurrent": false,
+      "description": "Built internal recruitment workflow microservices and automated document ingestion pipelines."
+    }
+  ],
+  "skills": [
+    {
+      "id": "sk-1",
+      "candidateId": "cand-prof-1",
+      "name": "TypeScript",
+      "proficiency": "Expert"
+    },
+    {
+      "id": "sk-2",
+      "candidateId": "cand-prof-1",
+      "name": "React & Next.js",
+      "proficiency": "Expert"
+    },
+    {
+      "id": "sk-3",
+      "candidateId": "cand-prof-1",
+      "name": "Node.js & Express",
+      "proficiency": "Advanced"
+    },
+    {
+      "id": "sk-4",
+      "candidateId": "cand-prof-1",
+      "name": "PostgreSQL",
+      "proficiency": "Advanced"
+    },
+    {
+      "id": "sk-5",
+      "candidateId": "cand-prof-1",
+      "name": "Tailwind CSS",
+      "proficiency": "Expert"
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-1",
+      "candidateId": "cand-prof-1",
+      "name": "AWS Certified Solutions Architect — Associate",
+      "issuingOrganization": "Amazon Web Services",
+      "issueDate": "2025-03",
+      "credentialUrl": "https://aws.amazon.com/certification/"
+    }
+  ],
+  "interviews": [
+    {
+      "id": "int-demo-1",
+      "applicationId": "app-demo-1",
+      "scheduledAt": "2026-12-14T13:53:01.024Z",
+      "durationMinutes": 45,
+      "interviewType": "Technical Assessment",
+      "meetingLink": "https://meet.careerhub.example/vanguard-tech-panel",
+      "notes": "System architecture & TypeScript live pairing session with Elena Vance and Staff Platform Engineer.",
+      "status": "Scheduled",
+      "createdAt": "2026-12-10T13:53:01.024Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "userId": "usr-cand-demo-1",
+      "title": "Interview Scheduled with Vanguard Cloud Systems",
+      "message": "Your Technical Assessment for Senior Full-Stack Engineer (Platform) has been scheduled.",
+      "type": "success",
+      "link": "/candidate/applications",
+      "isRead": false,
+      "createdAt": "2026-12-10T13:53:01.025Z"
+    },
+    {
+      "id": "notif-2",
+      "userId": "usr-rec-demo-1",
+      "title": "New Candidate Application",
+      "message": "Arjun Mehta applied for Senior Full-Stack Engineer (Platform).",
+      "type": "info",
+      "link": "/recruiter/applicants",
+      "isRead": false,
+      "createdAt": "2026-12-06T13:53:01.025Z"
+    }
+  ],
+  "contactMessages": [],
+  "newsletterSubscribers": [],
+  "adminClaimed": false
+}
